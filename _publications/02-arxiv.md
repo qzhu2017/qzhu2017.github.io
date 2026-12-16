@@ -21,10 +21,6 @@ arXiv Preprint
 [High-throughput Discovery of Magnetic Rare Earth Transition Metal Alloys](https://arxiv.org/abs/2608.25270)
 
 
-1. Mukta M-M, Ridwan O., Perriot R, **Zhu Q** (2026) 
-[Benchmarking Universal Machine Learning Force Fields for Crystal Structure Prediction of High-Energy Molecular Systems](https://arxiv.org/abs/2609.07477)
-arXiv Preprint
-
 1. **Zhu Q**, Weng Y-H (2026) 
 [Molecular Crystal Structure Prediction from Conditional Flow on the Unit Cells](http://arxiv.org/abs/2610.04193)
 arXiv Preprint
