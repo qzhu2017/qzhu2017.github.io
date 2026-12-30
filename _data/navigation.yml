@@ -51,6 +51,8 @@ publications:
     children:
       - title: "All"
         url: /publications/papers/all/
+      - title: "2027"
+        url: /publications/papers/2027/
       - title: "2026"
         url: /publications/papers/2026/
       - title: "2025"
