@@ -5,6 +5,19 @@ excerpt: "Peer-reviewed journal articles"
 redirect_from:
     - /papers/
 ---
+1. Ridwan O., Xue H-F, Chen Y-X, Cherukuri H, **Zhu Q** (2027)
+[Crystal Representation in the Reciprocal Space](https://iopscience.iop.org/article/10.1088/1402-4896/aed25d)
+Phys. Scr. 102 015915
+
+1. Mukta M-M, Ridwan O., Perriot R, **Zhu Q** (2026) 
+[Benchmarking Universal Machine Learning Force Fields for Geometry Optimization of High-Energy Molecular Systems](https://pubs.rsc.org/ra/article/doi/10.1039/d6ra08562h/1387897/Benchmarking-machine-learning-force-fields-for)
+RSC Advances, 2026, 16, 76780 - 76790, DOI: 10.1039/D6RA08562H
+
+1. Chak C, Dong, D-J, Shipitsyn V, Bombik A, **Zhu Q**, Morcrette M, Tarascon J-M and Ma L (2026) 
+[The Investigation of Thermal Stability of Na3V2(PO4)2F3/Hard Carbon Cylindrical Cells Using Accelerating Rate Calorimetry](https://doi.org/10.1149/1945-7111/aeb4f0)
+ J. Electrochem. Soc., DOI 10.1149/1945-7111/aeb4f0 
+
+
 1. Y-X Chen, **Zhu Q** (2026)
 [Free-Energy-Based Thermodynamic and Kinetic Landscapes of Cu-Nb Alloys](https://doi.org/10.1063/5.0342490)
 J. Appl. Phys., DOI: 10.1063/5.0342490
